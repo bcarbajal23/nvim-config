@@ -8,7 +8,11 @@ vim.cmd("set softtabstop=2")
 vim.cmd("set shiftwidth=2")
 
 vim.opt.swapfile = false
-
+vim.opt.clipboard = "unnamedplus"
+vim.opt.fixendofline = true
+vim.opt.endofline = true
+vim.opt.list = true
+vim.opt.listchars:append({ eol = '↲' })
 -- Naviagate vim panes
 vim.keymap.set("n", "<c-h>", ":TmuxNavigateLeft<CR>")
 vim.keymap.set("n", "<c-j>", ":TmuxNavigateDown<CR>")
