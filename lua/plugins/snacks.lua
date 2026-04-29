@@ -16,6 +16,7 @@ return {
     },
     picker = {
       enabled = true,
+      exclude = { ".git", "node_modules", },
       sources = {
         files = {
           hidden = true,
