@@ -13,6 +13,12 @@ vim.opt.fixendofline = true
 vim.opt.endofline = true
 vim.opt.list = true
 vim.opt.listchars:append({ eol = '↲' })
+-- Folding options
+vim.opt.foldmethod = "expr"
+vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+vim.opt.foldlevel = 99
+vim.opt.foldlevelstart = 99
+
 -- Naviagate vim panes
 vim.keymap.set("n", "<c-h>", ":TmuxNavigateLeft<CR>")
 vim.keymap.set("n", "<c-j>", ":TmuxNavigateDown<CR>")
